@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JGA Rätsel-Wanderung</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>JGA Rätsel-Wanderung</h1>
+    <div class="sub">
+      <span id="status">Lade…</span>
+      <button id="resetBtn" title="Fortschritt zurücksetzen">Reset</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Aktuelle Station</h2>
+      <div id="stationBox">—</div>
+
+      <div class="grid">
+        <div>
+          <div class="label">Entfernung</div>
+          <div class="value" id="distance">—</div>
+        </div>
+        <div>
+          <div class="label">Fortschritt</div>
+          <div class="value" id="progress">—</div>
+        </div>
+      </div>
+
+      <div class="codeRow">
+        <input id="codeInput" placeholder="Code eingeben" autocomplete="off" />
+        <button id="codeBtn">Freischalten</button>
+      </div>
+
+      <div id="feedback" class="feedback"></div>
+
+      <details class="hint">
+        <summary>Rätsel anzeigen</summary>
+        <div id="riddle">—</div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Karte</h2>
+      <div id="map"></div>
+      <p class="small">Tipp: Standortfreigabe erlauben.</p>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

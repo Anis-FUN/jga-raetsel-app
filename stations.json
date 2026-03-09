@@ -1,0 +1,51 @@
+{
+  "start": {
+    "label": "Start: Parking / Chalet du Club Vosgien, Lemberg",
+    "lat": 49.00618,
+    "lon": 7.38455
+  },
+  "stations": [
+    {
+      "title": "Station 1 – Cascade des Ondines",
+      "lat": 49.00618,
+      "lon": 7.38724,
+      "riddle": "Ihr steht am Wasser. Macht ein Teamfoto mit eurem besten Wasserfall-Gesicht. Wenn das geschafft ist, gebt den Code ein.",
+      "code": "ONDINES1"
+    },
+    {
+      "title": "Station 2 – Krippenfelsen",
+      "lat": 49.00474,
+      "lon": 7.40565,
+      "riddle": "Snackpause: Jeder nennt eine gute Eigenschaft des Bräutigams. Wenn niemand doppelt war, gibt es den Code.",
+      "code": "KRIPPE2"
+    },
+    {
+      "title": "Station 3 – Chorfelsen",
+      "lat": 49.00139,
+      "lon": 7.39816,
+      "riddle": "Ich habe Städte, aber keine Häuser. Ich habe Wälder, aber keine Bäume. Ich habe Flüsse, aber kein Wasser. Was bin ich?",
+      "code": "KARTE3"
+    },
+    {
+      "title": "Station 4 – Hasslingerfelsen",
+      "lat": 48.99705,
+      "lon": 7.40046,
+      "riddle": "Foto-Challenge: Stellt das erste Kennenlernen von Braut und Bräutigam als Standbild nach. Danach gibt es den Code.",
+      "code": "FELS4"
+    },
+    {
+      "title": "Station 5 – Bildmühlertal Picknickspot",
+      "lat": 49.00195,
+      "lon": 7.39246,
+      "riddle": "Essenspause: Schätzt, wie viele Jahre der Bräutigam die Braut kennt. Liegt ihr nah genug dran, bekommt ihr den Code.",
+      "code": "BILDMUEHLE5"
+    },
+    {
+      "title": "Station 6 – Finale im Bildmühlertal",
+      "lat": 49.00195,
+      "lon": 7.39246,
+      "riddle": "Finale: Ich werde nass beim Trocknen. Was bin ich?",
+      "code": "HANDTUCH6"
+    }
+  ]
+}
